@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME:นายธิติพัทธ์โชติ จันตระกูล
+# STUDENT ID:690610693
